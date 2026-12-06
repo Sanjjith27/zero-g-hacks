@@ -1,0 +1,360 @@
+{
+  "generated": "2026-12-06",
+  "units": "mm",
+  "models": [
+    {
+      "id": "grav-lock",
+      "name": "GRAV-LOCK",
+      "subtitle": "Gravity-cam desk hanger \u2014 zero screws, zero glue",
+      "parts": [
+        {
+          "id": "grav-lock-frame",
+          "name": "Cantilever frame",
+          "file": "/models/grav-lock-frame.stl",
+          "color": "#22d3ee",
+          "explode": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "dimensions": [
+            90.0,
+            24.0,
+            40.4
+          ],
+          "clearance": 0.25
+        },
+        {
+          "id": "grav-lock-cam",
+          "name": "Gravity cam lever",
+          "file": "/models/grav-lock-cam.stl",
+          "color": "#fbbf24",
+          "explode": [
+            0.0,
+            -30.0,
+            0.0
+          ],
+          "dimensions": [
+            15.78,
+            17.5,
+            30.35
+          ],
+          "clearance": 0.25
+        },
+        {
+          "id": "grav-lock-wedge",
+          "name": "Ratchet wedge",
+          "file": "/models/grav-lock-wedge.stl",
+          "color": "#f472b6",
+          "explode": [
+            22.0,
+            0.0,
+            10.0
+          ],
+          "dimensions": [
+            16.0,
+            17.5,
+            8.3
+          ],
+          "clearance": 0.25
+        },
+        {
+          "id": "grav-lock-dock",
+          "name": "Suspended dock",
+          "file": "/models/grav-lock-dock.stl",
+          "color": "#a78bfa",
+          "explode": [
+            60.0,
+            0.0,
+            0.0
+          ],
+          "dimensions": [
+            32.77,
+            24.0,
+            18.5
+          ],
+          "clearance": 0.2
+        }
+      ],
+      "specs": {
+        "dimensions": [
+          115.0,
+          24.0,
+          41.8
+        ],
+        "minClearance": 0.2,
+        "nozzle": 0.4,
+        "layerHeight": 0.2,
+        "infill": "15% Gyroid",
+        "volume": 25448.5,
+        "materialVolume": 8907.0,
+        "filamentLength": 3703,
+        "weight": 11.0,
+        "printTimeMinutes": 74,
+        "layerCount": 209,
+        "partCount": 4,
+        "deskThickness": 25.0,
+        "deskOpening": 32.0,
+        "wallThickness": 3.2,
+        "trunnionDiameter": 8.0,
+        "dovetailAngle": 45
+      }
+    },
+    {
+      "id": "planetary",
+      "name": "Herringbone Planetary",
+      "subtitle": "Print-in-place double-helical gearset",
+      "parts": [
+        {
+          "id": "ring",
+          "name": "Ring gear",
+          "file": "/models/ring.stl",
+          "color": "#22d3ee",
+          "explode": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 4411
+        },
+        {
+          "id": "sun",
+          "name": "Sun gear",
+          "file": "/models/sun.stl",
+          "color": "#fbbf24",
+          "explode": [
+            0.0,
+            0.0,
+            26.0
+          ],
+          "triangles": 1834
+        },
+        {
+          "id": "planet-0",
+          "name": "Planet 1",
+          "file": "/models/planet-0.stl",
+          "color": "#a78bfa",
+          "explode": [
+            25.29,
+            6.78,
+            14.0
+          ],
+          "triangles": 1835
+        },
+        {
+          "id": "planet-1",
+          "name": "Planet 2",
+          "file": "/models/planet-1.stl",
+          "color": "#c084fc",
+          "explode": [
+            -18.51,
+            18.51,
+            14.0
+          ],
+          "triangles": 1836
+        },
+        {
+          "id": "planet-2",
+          "name": "Planet 3",
+          "file": "/models/planet-2.stl",
+          "color": "#818cf8",
+          "explode": [
+            -6.78,
+            -25.29,
+            14.0
+          ],
+          "triangles": 1835
+        }
+      ],
+      "specs": {
+        "dimensions": [
+          50.0,
+          50.0,
+          10.0
+        ],
+        "minClearance": 0.25,
+        "nozzle": 0.4,
+        "layerHeight": 0.2,
+        "infill": "15% Gyroid",
+        "volume": 11809.8,
+        "materialVolume": 4133.4,
+        "filamentLength": 1718,
+        "weight": 5.1,
+        "printTimeMinutes": 34,
+        "layerCount": 50,
+        "partCount": 5
+      }
+    },
+    {
+      "id": "hinge",
+      "name": "Pip Hinge",
+      "subtitle": "Captive barrel hinge with 45\u00b0 internal cones",
+      "parts": [
+        {
+          "id": "hinge-pin",
+          "name": "Pin half",
+          "file": "/models/hinge-pin.stl",
+          "color": "#38bdf8",
+          "explode": [
+            -8.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 142
+        },
+        {
+          "id": "hinge-barrel",
+          "name": "Barrel half",
+          "file": "/models/hinge-barrel.stl",
+          "color": "#f472b6",
+          "explode": [
+            8.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 86
+        }
+      ],
+      "specs": {
+        "dimensions": [
+          30.0,
+          8.0,
+          8.0
+        ],
+        "minClearance": 0.25,
+        "nozzle": 0.4,
+        "layerHeight": 0.2,
+        "infill": "15% Gyroid",
+        "volume": 1347.7,
+        "materialVolume": 471.7,
+        "filamentLength": 196,
+        "weight": 0.6,
+        "printTimeMinutes": 4,
+        "layerCount": 40,
+        "partCount": 2
+      }
+    },
+    {
+      "id": "snap",
+      "name": "Cantilever Snap",
+      "subtitle": "Flexing hook and receiving slot",
+      "parts": [
+        {
+          "id": "snap-hook",
+          "name": "Cantilever hook",
+          "file": "/models/snap-hook.stl",
+          "color": "#34d399",
+          "explode": [
+            -9.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 42
+        },
+        {
+          "id": "snap-receiver",
+          "name": "Receiver",
+          "file": "/models/snap-receiver.stl",
+          "color": "#fbbf24",
+          "explode": [
+            9.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 23
+        }
+      ],
+      "specs": {
+        "dimensions": [
+          29.0,
+          14.0,
+          20.4
+        ],
+        "minClearance": 0.25,
+        "nozzle": 0.4,
+        "layerHeight": 0.2,
+        "infill": "15% Gyroid",
+        "volume": 2712.7,
+        "materialVolume": 949.5,
+        "filamentLength": 395,
+        "weight": 1.2,
+        "printTimeMinutes": 8,
+        "layerCount": 102,
+        "partCount": 2
+      }
+    },
+    {
+      "id": "flexure",
+      "name": "Bistable Flexure",
+      "subtitle": "Monolithic 0.8 mm compliant switch",
+      "parts": [
+        {
+          "id": "flexure",
+          "name": "Flexure frame",
+          "file": "/models/flexure.stl",
+          "color": "#a78bfa",
+          "explode": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "triangles": 136
+        }
+      ],
+      "specs": {
+        "dimensions": [
+          35.0,
+          35.0,
+          3.0
+        ],
+        "minClearance": 0.25,
+        "nozzle": 0.4,
+        "layerHeight": 0.2,
+        "infill": "15% Gyroid",
+        "volume": 1263.3,
+        "materialVolume": 442.2,
+        "filamentLength": 184,
+        "weight": 0.5,
+        "printTimeMinutes": 4,
+        "layerCount": 15,
+        "partCount": 1
+      }
+    },
+    {
+      "id": "assembly",
+      "name": "Assembly",
+      "subtitle": "Single-mesh export of the gearset",
+      "parts": [
+        {
+          "id": "assembly",
+          "name": "Full assembly",
+          "file": "/models/herringbone_gear.stl",
+          "color": "#38bdf8",
+          "explode": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      ],
+      "specs": {
+        "dimensions": [
+          50.0,
+          50.0,
+          10.0
+        ],
+        "minClearance": 0.25,
+        "nozzle": 0.4,
+        "layerHeight": 0.2,
+        "infill": "15% Gyroid",
+        "volume": 11809.8,
+        "materialVolume": 4133.4,
+        "filamentLength": 1718,
+        "weight": 5.1,
+        "printTimeMinutes": 34,
+        "layerCount": 50,
+        "partCount": 1
+      }
+    }
+  ]
+}

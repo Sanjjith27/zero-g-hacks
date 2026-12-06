@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+
+# tooling / build artifacts
+node_modules/
+viewer/node_modules/
+viewer/dist/
+.playwright-mcp/
+
+# generated CAD output
+exports/*
+!exports/.gitkeep
+
+# runtime logs
+*.log
